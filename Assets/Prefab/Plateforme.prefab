@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7494054508744852995}
   - component: {fileID: 9191096554723729991}
   - component: {fileID: 5881957577626561449}
-  m_Layer: 3
+  m_Layer: 7
   m_Name: Plateforme
   m_TagString: Untagged
   m_Icon: {fileID: 0}

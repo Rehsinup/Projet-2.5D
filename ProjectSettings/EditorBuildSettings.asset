@@ -5,9 +5,18 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/Tom_Niveau.unity
+    guid: aab414be9cb565549a5e64672774be19
+  - enabled: 1
+    path: Assets/Scenes/UI/UIAnime.unity
+    guid: 9a8a280dcc44d6245aa291ccbb18ecb9
+  - enabled: 1
+    path: Assets/Scenes/Playtest/PLAYTEST JOUR.unity
+    guid: 359b9bb4d47cc0d4186a8211908c78aa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

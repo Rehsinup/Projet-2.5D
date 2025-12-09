@@ -19,6 +19,7 @@ public class PlayerInputsManager : MonoBehaviour
         _inputs.Player.Attack_Light.started += _ => _character.Attack_Light();
         _inputs.Player.Interact.started += _ => _character.Interact();
         _inputs.Player.Pause.started += _ => _character.Pause();
+        _inputs.Player.Jump.canceled += _ => _character.CancelJumpenum();
         _inputs.Enable();
     }
 
